@@ -18,3 +18,5 @@ web/tsconfig.tsbuildinfo
 *.log
 *.md
 AGENTS.md
+workflows/
+tests/header_workflow.json
